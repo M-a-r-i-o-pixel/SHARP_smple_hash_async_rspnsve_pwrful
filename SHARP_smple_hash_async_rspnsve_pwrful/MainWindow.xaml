@@ -1,0 +1,28 @@
+﻿<Window x:Class="SHARP_smple_hash_async_rspnsve_pwrful.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SHARP_smple_hash_async_rspnsve_pwrful"
+        mc:Ignorable="d"
+        Title="SHARP: Simple Hashing Asynchronous Responsive Powerful" Height="450" Width="800">
+    <Grid Margin="0,0,-52,-79" Background="#FF72D174">
+        <TextBox HorizontalAlignment="Left" Height="20" Margin="30,10,30,10" TextWrapping="Wrap" VerticalAlignment="Top" Width="436" x:Name="InputFilePath"/>
+        <Button x:Name="InputSelectButton" Content="Select Input File" HorizontalAlignment="Left"
+                Margin="485,10,0,0" VerticalAlignment="Top" Width="121" Click="InputSelectButton_Click"
+                RenderTransformOrigin="1.047,0.821" Height="20" Background="#FF4938C3" Foreground="#FFE0E0CE" FontFamily="Arial" FontSize="14"/>
+        <TextBox HorizontalAlignment="Left" Height="20" Margin="30,50,30,10" TextWrapping="Wrap" VerticalAlignment="Top" Width="436" x:Name="OutputFilePath"/>
+        <Button x:Name="OutputSelectButton" Content="Select Output File" HorizontalAlignment="Left"
+        Margin="485,50,0,0" VerticalAlignment="Top" Width="121"
+        RenderTransformOrigin="1.047,0.821" Height="20" Click="OutputSelectButton_Click" Background="#FFD9D422" FontFamily="Arial" FontSize="14" Foreground="#FF0A4AF3"/>
+        <Button x:Name="HashButton" Content="HASH FILE CONTENT" Height="40" Margin="10,10,10,10"  VerticalAlignment="Center" Width="200" Click="HashButton_Click" Background="#FF03072D" FontSize="16" FontFamily="Arial Black" Foreground="#FFF0120A"></Button>
+        <RadioButton x:Name="Alg0" Content="MD5" HorizontalAlignment="Left" Margin="100,100,10,0" VerticalAlignment="Top" Checked="Alg0_Checked" IsChecked="True" FontFamily="Segoe UI Black"/>
+        <RadioButton x:Name="Alg1" Content="SHA256" HorizontalAlignment="Left" Margin="100,120,10,0" VerticalAlignment="Top" Checked="Alg1_Checked" FontFamily="Segoe UI Black"/>
+        <RadioButton x:Name="Alg2" Content="SHA384" HorizontalAlignment="Left" Margin="100,140,10,0" VerticalAlignment="Top" Checked="Alg2_Checked" FontFamily="Segoe UI Black"/>
+        <RadioButton x:Name="Alg3" Content="SHA512" HorizontalAlignment="Left" Margin="100,158,10,0" VerticalAlignment="Top" Checked="Alg3_Checked" FontFamily="Segoe UI Black"/>
+        <RadioButton x:Name="Alg4" Content="SHA3-256" HorizontalAlignment="Left" Margin="100,180,10,0" VerticalAlignment="Top" Checked="Alg4_Checked" FontFamily="Segoe UI Black"/>
+        <RadioButton x:Name="Alg5" Content="SHA3-384" HorizontalAlignment="Left" Margin="100,200,10,0" VerticalAlignment="Top" Checked="Alg5_Checked" FontFamily="Segoe UI Black"/>
+        <RadioButton x:Name="Alg6" Content="SHA3-512" HorizontalAlignment="Left" Margin="100,220,10,0" VerticalAlignment="Top" Checked="Alg6_Checked" FontFamily="Segoe UI Black"/>
+        <RadioButton x:Name="Alg7" Content="SHA1" HorizontalAlignment="Left" Margin="100,240,10,0" VerticalAlignment="Top" Checked="Alg7_Checked" FontFamily="Segoe UI Black"/>
+    </Grid>
+</Window>
